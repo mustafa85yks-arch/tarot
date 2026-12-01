@@ -1,0 +1,6 @@
+# Siteye gerekmeyen çalışma dosyaları (yerelde kalır, GitHub'a gitmez)
+gpt_promptlar/
+gorsel/yeni/
+gorsel/*_orijinal.*
+gorsel/logo_siyah.webp
+.DS_Store
